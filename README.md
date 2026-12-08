@@ -50,7 +50,7 @@ Proyecto integrador — **Diplomatura en Programación Backend (UNTREF - Sede Gu
    * `DB_PASSWORD=`
    * `DB_HOST=localhost`
    * `DB_PORT=3306`
-   * `JWT_SECRET=tu_clave_secreta`
+   * `JWT_SECRET=clave_secreta`
 
 3. **Crear la base de datos en MySQL:**
    Ejecutar `CREATE DATABASE seedlibra_db;` en MySQL/phpMyAdmin. Sequelize creará y sincronizará las tablas `users` y `books` automáticamente al iniciar el servidor.
